@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Printing Policy Watch | Josiah Gattle</title>
+<meta name="description" content="Josiah Gattle, Republican State Committeeman for Brevard County, Florida, tracks 87 bills, laws, court cases and rules on 3D printing and additive manufact">
+<link rel="canonical" href="https://policy.josiahgattle.com/">
+<meta property="og:title" content="3D Printing Policy Watch">
+<meta property="og:description" content="Josiah Gattle, Republican State Committeeman for Brevard County, Florida, tracks 87 bills, laws, court cases and rules on 3D printing and additive manufact">
+<meta property="og:url" content="https://policy.josiahgattle.com/">
+<meta property="og:type" content="website">
+<base target="_blank">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "3D Printing Policy Watch", "url": "https://policy.josiahgattle.com/", "description": "Josiah Gattle, Republican State Committeeman for Brevard County, Florida, tracks 87 bills, laws, court cases and rules on 3D printing and additive manufact", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Josiah Gattle", "jobTitle": "Republican State Committeeman for Brevard County, Florida", "url": "https://josiahgattle.com/"}, "about": ["3D printing policy", "additive manufacturing", "Florida legislation", "Second Amendment"]}</script>
+<style>
+:root{--bg:#f3f4f2;--surface:#fff;--ink:#1d2326;--muted:#5d676b;--line:#d7dbd8;--accent:#b8761c;--accent-ink:#fff;
+--firearms:#7a3b2e;--mfg:#1f6f6a;--hobby:#5b4a8a;--general:#4f5b62;
+--restrict:#a0441f;--restrict-bg:#f7e2d8;--protect:#2f7a3f;--protect-bg:#dcefe0;--neutral:#5d676b;--neutral-bg:#e6e9e7;--support:#245f99;--support-bg:#dde9f5;
+--display:"Archivo",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#141819;--surface:#1c2123;--ink:#e7eae8;--muted:#9aa4a7;--line:#2f3639;--accent:#e0a14a;--accent-ink:#1a1408;
+--firearms:#d98b77;--mfg:#6cc3bb;--hobby:#ab9be0;--general:#a7b3b8;--restrict:#f0a07f;--restrict-bg:#3d261d;--protect:#86cc93;--protect-bg:#1f3324;
+--neutral:#a7b0b3;--neutral-bg:#2a3033;--support:#8ab9e8;--support-bg:#1d2b3a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);padding:20px 16px 48px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;gap:22px}
+header{display:grid;gap:8px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.eyebrow{font:12px var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+h1{font-family:var(--display);font-stretch:112%;font-weight:800;font-size:clamp(28px,6vw,46px);line-height:1.02;margin:0}
+.lede{max-width:68ch;margin:0;color:var(--muted)}
+.crawl{font:12.5px var(--mono);color:var(--muted)}
+.band{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:var(--surface);padding:14px;display:grid;gap:2px}
+.stat .n{font-family:var(--display);font-weight:700;font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12.5px;color:var(--muted)} .stat.fl .n{color:var(--accent)}
+.filters{display:grid;gap:10px} .chips,.row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.chip{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 11px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select,input[type=search]{font:14px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 9px;min-width:0}
+input[type=search]{flex:1 1 220px} label.tog{display:flex;gap:6px;align-items:center;font-size:13.5px;color:var(--muted)}
+.count{font:12.5px var(--mono);color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.feed{display:grid;gap:12px}
+.item{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sec,var(--general));padding:14px 16px;display:grid;gap:8px;min-width:0}
+.item[data-sector=firearms]{--sec:var(--firearms)} .item[data-sector=manufacturing]{--sec:var(--mfg)} .item[data-sector=hobby]{--sec:var(--hobby)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font:12px var(--mono);color:var(--muted)}
+.sec{color:var(--sec,var(--general));font-weight:500;text-transform:uppercase;letter-spacing:.05em}
+.pill{font:600 12px var(--body);padding:2px 8px;border-radius:4px}
+.st-restrictive{background:var(--restrict-bg);color:var(--restrict)} .st-protective{background:var(--protect-bg);color:var(--protect)}
+.st-neutral{background:var(--neutral-bg);color:var(--neutral)} .st-supportive{background:var(--support-bg);color:var(--support)}
+.newtag{background:var(--accent);color:var(--accent-ink);font:700 11px var(--body);padding:2px 7px;border-radius:4px}
+.item h3{font-family:var(--display);font-weight:700;font-size:18px;line-height:1.25;margin:0}
+.item h3 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)} .item h3 a:hover{border-bottom-color:var(--accent)}
+.item p{margin:0;max-width:72ch} .status{font-size:13px;color:var(--muted)}
+.flk{font:11.5px var(--mono);color:var(--accent);letter-spacing:.05em;text-transform:uppercase;margin-right:6px}
+.empty{background:var(--surface);border:1px dashed var(--line);padding:24px}
+footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;display:grid;gap:6px}
+footer a{color:inherit}
+h2.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Florida · Firearms · Manufacturing · Hobby</div>
+  <h1>3D Printing Policy Watch</h1>
+  <p class="lede">Josiah Gattle, the Republican State Committeeman for Brevard County, Florida, tracks bills, laws, court cases, rules and reports on 3D printing and additive manufacturing, with the Florida angle on each. The tracker follows firearms, manufacturing and hobby policy from a maker-rights perspective and is updated weekly.</p>
+  <div class="crawl">Last updated Dec 7, 2026</div>
+</header>
+<section class="band" aria-label="Summary">
+  <div class="stat"><span class="n">87</span><span class="l">items tracked</span></div>
+  <div class="stat"><span class="n">29</span><span class="l">restrictive measures</span></div>
+  <div class="stat fl"><span class="n">22</span><span class="l">Florida items</span></div>
+  <div class="stat"><span class="n">3</span><span class="l">new this week</span></div>
+</section>
+<section class="filters" aria-label="Filters">
+  <div class="chips" id="secChips" role="group" aria-label="Sector">
+    <button type="button" class="chip" data-sec="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-sec="firearms" aria-pressed="false">Firearms</button>
+    <button type="button" class="chip" data-sec="manufacturing" aria-pressed="false">Manufacturing</button>
+    <button type="button" class="chip" data-sec="hobby" aria-pressed="false">Hobby &amp; makers</button>
+    <button type="button" class="chip" data-sec="general" aria-pressed="false">General</button>
+  </div>
+  <div class="row">
+    <select id="fJur" aria-label="Jurisdiction"><option value="">All jurisdictions</option><option value="Florida">Florida</option><option value="Federal">Federal</option><option value="California">California</option><option value="Colorado">Colorado</option><option value="Delaware">Delaware</option><option value="Industry">Industry</option><option value="Massachusetts">Massachusetts</option><option value="Minnesota">Minnesota</option><option value="National">National</option><option value="New Jersey">New Jersey</option><option value="New York">New York</option><option value="Oregon">Oregon</option><option value="Virginia">Virginia</option><option value="Washington">Washington</option></select>
+    <select id="fKind" aria-label="Type"><option value="">All types</option><option value="bill">bill</option><option value="case">case</option><option value="event">event</option><option value="law">law</option><option value="news">news</option><option value="program">program</option><option value="report">report</option><option value="rule">rule</option></select>
+    <select id="fStance" aria-label="Stance"><option value="">Any stance</option><option value="restrictive">Restrictive</option><option value="protective">Protective</option><option value="supportive">Supportive</option><option value="neutral">Neutral</option></select>
+    <input type="search" id="fQ" placeholder="Search titles and summaries" aria-label="Search">
+  </div>
+  <div class="row"><label class="tog"><input type="checkbox" id="fNew"> New this week</label><span class="count" id="count">Showing 87 of 87</span></div>
+</section>
+<section class="feed" id="feed" aria-live="polite">
+<h2 class="sr">Tracked items</h2>
+<article class="item" id="rapid-tct-2027" data-sector="general" data-jur="National" data-kind="event" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">General</span><span>National</span><span>event</span><time datetime="2027-04-12">Apr 12, 2027</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.tctmagazine.com/call-for-speakers-is-open-for-rapid-tct-conference-2027/" rel="noopener">RAPID + TCT 2027</a></h3>
+  <div class="status">Status: Scheduled; call for speakers closed Nov. 4, 2026</div>
+  <p>North America&#x27;s largest additive manufacturing event runs April 12 to 15, 2027 at Huntington Place in Detroit. Its listed tracks cover applications, essentials and R&amp;D, with no stated policy track.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A networking venue for Space Coast suppliers, and a place to pitch a policy session through SME or the AM Coalition.</p>
+</article>
+<article class="item" id="florida-2027-regular-session-calendar" data-sector="firearms" data-jur="Florida" data-kind="news" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>news</span><time datetime="2027-03-02">Mar 2, 2027</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.floridabar.org/the-florida-bar-news/legislative-committee-meetings-set-to-begin-in-november/" rel="noopener">Florida 2027 Regular Session calendar</a></h3>
+  <div class="status">Status: Session convenes Mar 2, 2027</div>
+  <p>After the Nov. 17, 2026 organization session, interim committee weeks run Nov. 30-Dec. 3, 2026 and five weeks in January-February 2027. The regular session convenes March 2, 2027.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Briefing materials should be ready before the first committee week on Nov. 30, 2026.</p>
+</article>
+<article class="item" id="virginia-hb-40-2026-ch-531-unserialized-firearms" data-sector="firearms" data-jur="Virginia" data-kind="law" data-stance="restrictive" data-new="1">
+  <div class="meta"><span class="sec">Firearms</span><span>Virginia</span><span>law</span><time datetime="2027-01-01">Jan 1, 2027</time><span class="pill st-restrictive">restrictive</span><span class="newtag">NEW</span></div>
+  <h3><a href="https://legiscan.com/VA/text/HB40/2026" rel="noopener">Virginia HB 40 (Ch. 531, 2026) — ban on unserialized firearms and unfinished frames/receivers</a></h3>
+  <div class="status">Status: Enacted Apr 2026; sales/making ban effective Jan 1, 2027; possession ban Jul 1, 2027</div>
+  <p>Signed by Gov. Spanberger without amendments in April 2026, HB 40 bars making, assembling, buying, selling or transferring unserialized firearms and unfinished frames or receivers, and later bans possessing them. Its definitions expressly reach items produced by additive processes or printing, so home-printed frames are covered. First offenses are misdemeanors, repeat offenses felonies, and the reported text has no grandfather clause beyond limited exceptions.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A neighboring Southern state just adopted the serialization/possession model Florida Democrats have filed and failed to pass (SB 888, HB 65), making it a likely template for 2027 Florida filings.</p>
+</article>
+<article class="item" id="defense-distributed-v-davenport-no-26-184-cert-petition" data-sector="firearms" data-jur="Federal" data-kind="case" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>case</span><time datetime="2026-11-25">Nov 25, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-184.html" rel="noopener">Defense Distributed v. Davenport, No. 26-184 (cert petition)</a></h3>
+  <div class="status">Status: Pending — NJ brief in opposition filed Nov 25, 2026; awaiting conference distribution</div>
+  <p>The petition asks the Supreme Court whether computer files usable to 3D print firearms are protected speech. The Court requested a response from New Jersey, which signals some interest.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the case to watch before Florida&#x27;s March 2027 session.</p>
+</article>
+<article class="item" id="rigby-v-jennings-d-del-no-21-1523" data-sector="firearms" data-jur="Delaware" data-kind="case" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Delaware</span><span>case</span><time datetime="2026-11-12">Nov 12, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.ammoland.com/wp-content/uploads/2026/09/rigby-v-jennings-delaware.pdf" rel="noopener">Rigby v. Jennings (D. Del. No. 21-1523)</a></h3>
+  <div class="status">Status: Decided Sep 10, 2026; Delaware post-judgment motion to alter judgment pending (FPC opposed Nov 12)</div>
+  <p>Judge Noreika held Delaware&#x27;s bans on possessing unserialized guns and on home manufacture and assembly facially unconstitutional under Bruen. The distribution ban survived, and a First Amendment challenge to the instructions ban failed because the files were not shown to be expressive. Delaware has since asked the court to alter the judgment, citing a new serialization grace-period law; FPC&#x27;s November 12 opposition argues the new law leaves home-building banned.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It confirms home-building bans are constitutionally vulnerable while file bans remain the live battleground.</p>
+</article>
+<article class="item" id="cpsc-small-batch-manufacturer-program" data-sector="hobby" data-jur="National" data-kind="rule" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>rule</span><time datetime="2026-11-06">Nov 6, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.cpsc.gov/smallbatch" rel="noopener">CPSC Small Batch Manufacturer program</a></h3>
+  <div class="status">Status: In effect; annual registration required</div>
+  <p>Small firms at or under about $1.44M in revenue and 7,500 units per product can use non-third-party testing for some children&#x27;s product rules, but only after registering yearly. It is not an exemption: certificates and tracking labels are still required.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida makers who print toys or figures for kids need this. It is a practical, non-gun topic for small-business audiences.</p>
+</article>
+<article class="item" id="space-coast-fablab-melbourne" data-sector="hobby" data-jur="Florida" data-kind="news" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>Florida</span><span>news</span><time datetime="2026-11-06">Nov 6, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://fablabs.io/labs/spacecoastfablab" rel="noopener">Space Coast FabLab, Melbourne</a></h3>
+  <div class="status">Status: Listed active on FabLabs.io</div>
+  <p>A Melbourne fab lab offering 3D printers, laser and vinyl cutters, a machine shop and classes for all ages. It lists manager David Beavers and director Martin Gallagher.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A local example of the education and makerspace users that blocking mandates would burden, and a possible host for a community forum.</p>
+</article>
+<article class="item" id="astro-america-dart-crada-eglin-gray-wolf" data-sector="manufacturing" data-jur="Florida" data-kind="program" data-stance="supportive" data-new="1">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>program</span><time datetime="2026-10-21">Oct 21, 2026</time><span class="pill st-supportive">supportive</span><span class="newtag">NEW</span></div>
+  <h3><a href="https://3dprint.com/334562/astro-america-leads-9m-afrl-crada-to-advance-3d-printed-missile-production/" rel="noopener">ASTRO America / AFRL DART CRADA — 3D-printed missile production lab near Eglin AFB</a></h3>
+  <div class="status">Status: Announced Oct 2026; ~$9M joint investment; lab being stood up</div>
+  <p>ASTRO America (the nonprofit that runs AM Forward) signed a cooperative R&amp;D agreement with the Air Force Research Laboratory, joined by Northrop Grumman and FSU&#x27;s InSPIRE center, to build a manufacturing R&amp;D site near Eglin AFB. The DART initiative uses additive manufacturing plus casting and machining to cut cost and qualification time for subsonic missile bodies, starting with Northrop&#x27;s Gray Wolf. InSPIRE itself was largely funded by a roughly $98–100M Triumph Gulf Coast grant.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A live example of Florida dollars (Triumph Gulf Coast) building defense additive-manufacturing capacity in the Panhandle that Space Coast leaders can point to when asking for comparable investment.</p>
+</article>
+<article class="item" id="stratasys-v-bambu-lab-ed-tex-2-24-cv-644" data-sector="hobby" data-jur="Federal" data-kind="case" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>Federal</span><span>case</span><time datetime="2026-10-14">Oct 14, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://3dprintingindustry.com/news/latest-ptab-rulings-on-stratasys-patents-complicate-bambu-lab-lawsuit-255696/" rel="noopener">Stratasys v. Bambu Lab (E.D. Tex. No. 2:24-cv-00644) and related PTAB reviews</a></h3>
+  <div class="status">Status: Jury verdict $27.6M against Bambu; PTAB invalidated most challenged claims (Sep–Oct 2026); appeals expected</div>
+  <p>A Texas federal jury found Bambu Lab infringed four Stratasys patents and awarded about $27.6 million, covering features such as force detection, purge towers and toolpath generation. In late September and early October 2026 the Patent Trial and Appeal Board held most challenged claims in four Bambu-filed reviews unpatentable, undercutting part of the verdict and a second pending Stratasys suit; Federal Circuit appeals are expected.</p>
+  <p class="fl"><span class="flk">Florida angle</span>How patents on basic printer functions are enforced affects the price and availability of the consumer machines Florida hobbyists, schools and small print shops depend on.</p>
+</article>
+<article class="item" id="people-v-polymaker-llc-san-diego-superior-court" data-sector="hobby" data-jur="California" data-kind="case" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>California</span><span>case</span><time datetime="2026-10-05">Oct 5, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.ammoland.com/wp-content/uploads/2026/10/Complaint_Polymaker.pdf" rel="noopener">People v. Polymaker LLC (San Diego Superior Court) — filament maker sued over ghost guns</a></h3>
+  <div class="status">Status: Pending — complaint filed Oct 2026</div>
+  <p>San Diego County Counsel, suing in the name of the People of California with Giffords Law Center as co-counsel, filed an Unfair Competition Law suit against 3D-printer filament maker Polymaker LLC. The complaint alleges the company&#x27;s marketing made it complicit in unlicensed firearm manufacturing, citing California&#x27;s firearm precursor part rules and the Firearm Industry Responsibility Act, and seeks disgorgement, per-violation civil penalties and an injunction, while saying it does not seek to ban filament sales.</p>
+  <p class="fl"><span class="flk">Florida angle</span>First attempt to make a general-purpose 3D-printing material supplier liable for ghost guns — a theory that could reach Florida suppliers and makers who sell into California.</p>
+</article>
+<article class="item" id="fcc-26-73-test-lab-geographic-limits" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2026-10-01">Oct 1, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://docs.fcc.gov/public/attachments/FCC-26-73A1.pdf" rel="noopener">FCC 26-73: Equipment test labs limited to U.S. and reciprocal economies (ET Docket 24-136)</a></h3>
+  <div class="status">Status: Adopted Oct 2026; takes effect Dec 1, 2028; FNPRM open</div>
+  <p>The FCC finalized rules ending recognition of device test labs, certification bodies and accreditors located in countries without a reciprocal agreement with the U.S., chiefly mainland China, starting December 1, 2028. Products already certified before then stay legal to sell and use; a further notice asks whether to extend the limits to self-declared devices and to labs with ownership ties to those countries. Wi-Fi-equipped consumer 3D printers need FCC authorization, so Chinese printer makers will have to move testing elsewhere.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida makers and print farms that rely on imported Chinese printers could see slower model launches and higher costs after 2028, while U.S. and allied test labs may gain business.</p>
+</article>
+<article class="item" id="california-ab-2047-ch-461-stats-2026-firearm-printing-pr" data-sector="firearms" data-jur="California" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>California</span><span>law</span><time datetime="2026-09-26">Sep 26, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2047" rel="noopener">California AB 2047 (Ch. 461, Stats. 2026): Firearm Printing Prevention Act</a></h3>
+  <div class="status">Status: Enacted Sep 26, 2026</div>
+  <p>As enacted, AB 2047 bans sales of printers without blocking technology only if ASTM International publishes a standard. Cal DOJ then has 24 months to set rules, and its duty to look ends if no standard exists by July 1, 2029. Earlier versions had hard 2028-29 deadlines, slicer coverage and circumvention crimes, which were dropped after industry pushback.</p>
+  <p class="fl"><span class="flk">Florida angle</span>The ASTM-trigger compromise shows industry can water down print mandates, and Florida opponents should know it as a fallback.</p>
+</article>
+<article class="item" id="defense-distributed-v-blanche-n-d-tex-frame-receiver-rul" data-sector="firearms" data-jur="Federal" data-kind="case" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>case</span><time datetime="2026-08-17">Aug 17, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.nraila.org/articles/20260824/scotus-statutory-ruling-not-the-final-word-on-biden-era-frame-or-receiver-rule" rel="noopener">Defense Distributed v. Blanche (N.D. Tex.): frame/receiver rule unconstitutional as applied</a></h3>
+  <div class="status">Status: Decided Aug 2026 (party-specific relief)</div>
+  <p>Judge Reed O&#x27;Connor held two parts of ATF&#x27;s frame/receiver rule unconstitutional as applied to the plaintiffs. He found a Second Amendment right to make guns for personal use and held terms like &#x27;readily&#x27; unconstitutionally vague. Relief covers only the plaintiffs and their members.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the first federal ruling recognizing a self-manufacture right, a strong citation for Florida protective legislation.</p>
+</article>
+<article class="item" id="navy-ppd-802-8436658-streamlined-path-for-am-submarine-p" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2026-08-11">Aug 11, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://3dprintingindustry.com/news/navy-fast-tracks-3d-printed-parts-to-boost-submarine-production-254114/" rel="noopener">Navy PPD 802-8436658: streamlined path for AM submarine parts</a></h3>
+  <div class="status">Status: Requirements released</div>
+  <p>The Navy&#x27;s Submarine Industrial Base office issued a streamlined technical pathway for replacing cast and wrought submarine parts with printed metal parts while keeping SUBSAFE standards. It supports the goal of building one Columbia-class and two Virginia-class submarines a year.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida metal-AM suppliers such as Sintavia could compete for submarine replacement-part work.</p>
+</article>
+<article class="item" id="3dprintingisnotacrime-org-state-legislation-tracker-laun" data-sector="hobby" data-jur="National" data-kind="report" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>report</span><time datetime="2026-08-01">Aug 1, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://3dprintingisnotacrime.org/about" rel="noopener">3dprintingisnotacrime.org state legislation tracker launched</a></h3>
+  <div class="status">Status: Active; launched Aug. 1, 2026</div>
+  <p>David Tobin&#x27;s site tracks 3D printing legislation by state for makers, educators and small businesses, with a pending/enacted/failed map, an international page, an RSS changelog and an email sign-up. It hosts the joint industry letter opposing California AB 2047.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida is not yet tracked as an active state, which leaves room for a Florida-specific companion resource on JosiahGattle.com.</p>
+</article>
+<article class="item" id="fy2027-ndaa-h-r-8800-s-4784" data-sector="manufacturing" data-jur="Federal" data-kind="bill" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>bill</span><time datetime="2026-07-22">Jul 22, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.everycrsreport.com/files/2026-09-01_IN12704_5febe81defbc4a83dad47a95acd74ace07d6be21.html" rel="noopener">FY2027 NDAA (H.R. 8800 / S. 4784)</a></h3>
+  <div class="status">Status: House passed 216-212 on July 22, 2026; Senate cloture on motion to proceed failed July 14, 2026</div>
+  <p>The annual defense authorization for FY2027 is not yet enacted. The Senate committee bill includes a section on additive manufacturing for rocket propellant systems. Final AM provisions depend on conference negotiations.</p>
+  <p class="fl"><span class="flk">Florida angle</span>The rocket-propellant AM language matters to solid-motor and launch suppliers tied to Cape Canaveral.</p>
+</article>
+<article class="item" id="eo-securing-america-s-defense-supply-chains-and-ensuring" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2026-07-20">Jul 20, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.whitehouse.gov/fact-sheets/2026/07/fact-sheet-president-donald-j-trump-secures-americas-defense-supply-chains-and-ensures-domestic-acquisition-of-critical-materials/" rel="noopener">EO: Securing America&#x27;s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials</a></h3>
+  <div class="status">Status: Signed; waiver limits phase in from Jan. 1, 2027</div>
+  <p>Tightens waivers for covered-nation materials in defense systems, requires mapping of supply chains from raw material to finished product, and calls for faster qualification of new domestic sources. Analysts see AM&#x27;s digital traceability and short supply chains as a good fit for these requirements.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Faster qualification of domestic suppliers could help Florida print shops break into defense supply chains.</p>
+</article>
+<article class="item" id="icc-1150-standard-for-3d-printed-walls" data-sector="manufacturing" data-jur="Industry" data-kind="rule" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Industry</span><span>rule</span><time datetime="2026-07-15">Jul 15, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.iccsafe.org/building-safety-journal/bsj-technical/advancing-the-future-of-construction-a-new-standard-for-3d-printed-wall-systems" rel="noopener">ICC 1150 standard for 3D-printed walls</a></h3>
+  <div class="status">Status: ANSI-approved July 15, 2026</div>
+  <p>The International Code Council&#x27;s first consensus standard for 3D-printed cementitious walls. It sets minimum requirements for materials, qualification, inspection and structural design of load-bearing, non-load-bearing and shear walls. Codes can now reference it directly instead of relying on case-by-case evaluation.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Gives the Florida Building Commission a ready standard to reference in future code cycles.</p>
+</article>
+<article class="item" id="prosecutors-against-gun-violence-letter-to-bambu-lab-cre" data-sector="hobby" data-jur="National" data-kind="news" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>news</span><time datetime="2026-07-06">Jul 6, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.fabbaloo.com/?p=238471" rel="noopener">Prosecutors Against Gun Violence letter to Bambu Lab, Creality and Flashforge</a></h3>
+  <div class="status">Status: Letter sent; no company responses reported</div>
+  <p>A national prosecutors&#x27; group asked the three largest consumer printer brands to build blocking technology into all US printers, consistent with New York&#x27;s law. They requested meetings with the companies.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Voluntary industry adoption would reach Florida buyers with no Florida law at all, an argument for a protective Florida position.</p>
+</article>
+<article class="item" id="florida-residential-code-appendix-aw-3d-printed-building" data-sector="manufacturing" data-jur="Florida" data-kind="rule" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>rule</span><time datetime="2026-07-01">Jul 1, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://shop.iccsafe.org/media/wysiwyg/material/5610L26-TOC.pdf" rel="noopener">Florida Residential Code Appendix AW: 3D-Printed Building Construction</a></h3>
+  <div class="status">Status: Included in 2023 and 2026 FBC-R as an appendix; applies only if specifically adopted; 9th Ed. effective ~Dec. 31, 2026</div>
+  <p>The Florida Residential Code includes Appendix AW, which sets design, construction and special-inspection rules for 3D-printed buildings. Florida&#x27;s administrative chapter says appendices do not apply unless specifically adopted, so printed homes still go through case-by-case engineered approval. The date reflects the July 2026 printing of the 9th Edition.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Adopting Appendix AW statewide would give builders of printed hurricane-resistant homes a predictable permit path.</p>
+</article>
+<article class="item" id="joint-industry-letter-opposing-california-ab-2047" data-sector="hobby" data-jur="California" data-kind="news" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>California</span><span>news</span><time datetime="2026-06-30">Jun 30, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://3dprintingisnotacrime.org/california" rel="noopener">Joint industry letter opposing California AB 2047</a></h3>
+  <div class="status">Status: Delivered to CA Senate (undated memo)</div>
+  <p>About 30 organizations, including Prusa Research, MatterHackers, Polymaker, MAKE Magazine, VORON Design and right-to-repair groups, plus individuals such as Josef Prusa, Joel Telling and Louis Rossmann, signed a memo opposing AB 2047. It is the broadest public coalition of printer makers and maker-community leaders on this issue.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A ready list of potential allies and podcast or interview contacts for a Florida voice on maker rights.</p>
+</article>
+<article class="item" id="louis-rossmann-frames-3d-printer-bills-as-manufacturing" data-sector="hobby" data-jur="National" data-kind="news" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>news</span><time datetime="2026-06-07">Jun 7, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://bearingarms.com/camedwards/2026/06/07/right-to-repair-youtube-star-takes-on-the-man-behind-3d-printing-bans-n1232772" rel="noopener">Louis Rossmann frames 3D printer bills as &#x27;manufacturing control&#x27;</a></h3>
+  <div class="status">Status: Published</div>
+  <p>Right-to-repair YouTuber Louis Rossmann released widely viewed videos opposing printer-blocking laws. He said they are about manufacturing control rather than gun control and attributed most of the push to Michael Bloomberg.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Shows that the right-to-repair audience is already mobilized, and a Florida Republican can speak to it without leaning only on gun-rights framing.</p>
+</article>
+<article class="item" id="james-madison-institute-florida-tech-innovation-summit" data-sector="general" data-jur="Florida" data-kind="event" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">General</span><span>Florida</span><span>event</span><time datetime="2026-06-03">Jun 3, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://jamesmadison.org/event/2026-florida-tech-innovation-summit/" rel="noopener">James Madison Institute Florida Tech &amp; Innovation Summit</a></h3>
+  <div class="status">Status: 2026 edition held June 3-4; 2027 not announced</div>
+  <p>Florida&#x27;s main conservative think tank ran a tech policy summit in Coral Gables covering AI regulation, Fourth Amendment privacy and surveillance, and broadband. R Street and Libertas Institute led panels.</p>
+  <p class="fl"><span class="flk">Florida angle</span>The best-fit conservative stage in Florida to pitch a 2027 panel on print-blocking mandates as a surveillance and small-business issue.</p>
+</article>
+<article class="item" id="ny-executive-law-837-aa-3d-printer-blocking-technology-w" data-sector="firearms" data-jur="New York" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New York</span><span>law</span><time datetime="2026-05-27">May 27, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.nysenate.gov/legislation/laws/EXC/837-AA" rel="noopener">NY Executive Law § 837-aa: 3D printer blocking-technology working group</a></h3>
+  <div class="status">Status: Enacted 2026; working group phase</div>
+  <p>DCJS, the Department of State and SUNY must convene experts to recommend minimum performance and anti-circumvention standards for firearm blueprint detection, and DCJS then issues rules. If the group finds the technology infeasible, no rules are required. The section also lets the state build a library of gun files to share with printer makers.</p>
+  <p class="fl"><span class="flk">Florida angle</span>The law&#x27;s own feasibility escape hatch admits the technology may not work, which is a useful point in Florida testimony.</p>
+</article>
+<article class="item" id="ny-fy27-budget-part-c-s-9005-c-a-10005-ch-55-of-2026-3d" data-sector="firearms" data-jur="New York" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New York</span><span>law</span><time datetime="2026-05-27">May 27, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.nysenate.gov/legislation/laws/GBS/396-EEEE" rel="noopener">NY FY27 budget Part C (S.9005-C/A.10005, Ch. 55 of 2026): 3D printer blocking mandate and digital-code crimes</a></h3>
+  <div class="status">Status: Enacted May 27, 2026</div>
+  <p>New York&#x27;s budget made it the first state to require blocking technology on 3D printers sold in the state. It also criminalized unlicensed sale, transfer or intent-based possession of digital firearm manufacturing code, and banned easily convertible pistols. Lawmakers passed it inside a must-pass budget bill (Senate 39-22, Assembly 93-47).</p>
+  <p class="fl"><span class="flk">Florida angle</span>This is the leading template a Florida print-blocker bill would copy, so Florida should be ready to answer it before session.</p>
+</article>
+<article class="item" id="ny-gbl-396-eeee-ban-on-selling-3d-printers-without-block" data-sector="firearms" data-jur="New York" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New York</span><span>law</span><time datetime="2026-05-27">May 27, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.nysenate.gov/legislation/laws/GBS/396-EEEE" rel="noopener">NY GBL § 396-eeee: ban on selling 3D printers without blocking technology</a></h3>
+  <div class="status">Status: Enacted 2026; effective 1 yr after DCJS rules (reported 2029+)</div>
+  <p>Once DCJS rules are issued, the law bars selling or delivering non-compliant 3D printers in New York, with AG enforcement, a $5,000 per-product penalty and a private right of action. Only dual-licensed gunsmith/FFL buyers may obtain unfiltered printers, and only with written AG authorization.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It would effectively require AG permission to buy an unfiltered printer, a burden Florida print shops, schools and aerospace suppliers would oppose.</p>
+</article>
+<article class="item" id="bambu-lab-authorization-control-firmware-and-agpl-disput" data-sector="hobby" data-jur="National" data-kind="news" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>news</span><time datetime="2026-05-23">May 23, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.notebookcheck.net/Bambu-Lab-backtracks-after-SFC-accuses-company-of-AGPL-violations-and-legal-threats.1303904.0.html" rel="noopener">Bambu Lab Authorization Control firmware and AGPL dispute</a></h3>
+  <div class="status">Status: Ongoing; Bambu walked back legal-threat language May 2026</div>
+  <p>Bambu&#x27;s 2025 firmware update limited third-party software access. A 2026 threat against an OrcaSlicer fork developer drew backlash from Rossmann and an AGPL complaint from the Software Freedom Conservancy. Bambu said it regretted that its statements were read as legal threats.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida hobbyists who own the most popular consumer printers have already seen lockdown in practice, which makes government-mandated lockdown easy to explain.</p>
+</article>
+<article class="item" id="nist-mep-technology-accelerator-pilot-am-aerospace" data-sector="manufacturing" data-jur="Federal" data-kind="program" data-stance="supportive" data-new="1">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>program</span><time datetime="2026-05-20">May 20, 2026</time><span class="pill st-supportive">supportive</span><span class="newtag">NEW</span></div>
+  <h3><a href="https://www.federalregister.gov/documents/2026/05/20/2026-10105/mep-pilot-program" rel="noopener">NIST MEP Technology Accelerator Pilot — additive manufacturing for aerospace components</a></h3>
+  <div class="status">Status: Notice of intent published May 20, 2026; funding opportunity expected via Grants.gov</div>
+  <p>NIST&#x27;s Hollings Manufacturing Extension Partnership announced a pilot that would fund roughly $20 million per project over two years to speed adoption of advanced manufacturing, with one track focused on additive manufacturing of aerospace components. Only existing MEP Center awardees or consortia of them may apply.</p>
+  <p class="fl"><span class="flk">Florida angle</span>FloridaMakes is Florida&#x27;s MEP Center and therefore eligible to compete, which could direct federal AM money to Space Coast aerospace suppliers.</p>
+</article>
+<article class="item" id="wkmg-news-6-ghost-guns-in-florida-atf-data-on-florida" data-sector="firearms" data-jur="Florida" data-kind="news" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>news</span><time datetime="2026-05-18">May 18, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.clickorlando.com/news/investigators/2026/05/18/ghost-guns-in-florida-how-untraceable-weapons-make-it-harder-to-solve-crimes/" rel="noopener">WKMG News 6: Ghost guns in Florida (ATF data on Florida)</a></h3>
+  <div class="status">Status: Published May 18, 2026</div>
+  <p>Citing a 2024 ATF report, the station says Florida ranked fifth nationally in ghost guns recovered at crime scenes and led in recovered machine-gun conversion devices. Central Florida sheriffs declined comment, and some said ghost guns are not a local problem. No FDLE-specific data was cited.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the closest available Florida data point and shows the need for a public-records request to FDLE and local sheriffs.</p>
+</article>
+<article class="item" id="groundswell-startups-prototype-lab-marks-three-years" data-sector="general" data-jur="Florida" data-kind="news" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">General</span><span>Florida</span><span>news</span><time datetime="2026-05-06">May 6, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://spacecoastdaily.com/2026/05/groundswell-startups-celebrates-3-years-of-prototype-lab-driving-product-innovation-on-the-space-coast/" rel="noopener">Groundswell Startups Prototype Lab marks three years</a></h3>
+  <div class="status">Status: Operating</div>
+  <p>Melbourne&#x27;s Groundswell Startups Prototype Lab provides in-house 3D printing, small-batch production and design-for-manufacturing to Space Coast founders. It has supported more than 50 founders and 25 interns.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Concrete Brevard evidence that 3D printing is economic-development infrastructure, not just a hobby or a gun issue.</p>
+</article>
+<article class="item" id="colorado-hb26-1144-ban-on-3d-printing-firearms-and-compo" data-sector="firearms" data-jur="Colorado" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Colorado</span><span>law</span><time datetime="2026-05-04">May 4, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://leg.colorado.gov/bills/hb26-1144" rel="noopener">Colorado HB26-1144: ban on 3D printing firearms and components</a></h3>
+  <div class="status">Status: Enacted May 4, 2026</div>
+  <p>HB26-1144 makes it a crime to knowingly 3D print (additive or subtractive) a potentially functional gun, unfinished frame or receiver, large-capacity magazine or rapid-fire device. A first offense is a misdemeanor and repeat offenses are felonies. It exempts licensed manufacturers and accredited gunsmithing programs, and does not include the file or printer-blocking provisions advocates sought.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is a conduct-based approach that avoids tool mandates, though it still bans lawful home building.</p>
+</article>
+<article class="item" id="ctrlpew-llc-v-chiu-m-d-fla-no-6-26-cv-340" data-sector="firearms" data-jur="Florida" data-kind="case" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>case</span><time datetime="2026-05-01">May 1, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://dockets.justia.com/docket/florida/flmdce/6:2026cv00340/453899" rel="noopener">CTRLPEW LLC v. Chiu (M.D. Fla. No. 6:26-cv-340)</a></h3>
+  <div class="status">Status: Pending — TRO denied Feb 27, 2026; MTD pending</div>
+  <p>Florida publishers, joined in May by a Florida licensed manufacturer and residents, sued California officials in Orlando federal court. They seek to bar enforcement of California&#x27;s file-distribution laws against Florida-based speech, raising First Amendment, extraterritoriality, Commerce Clause and Second Amendment claims. Judge Byron denied a TRO, and California&#x27;s motion to dismiss is pending.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is a live Florida federal case testing whether another state can police Floridians&#x27; online publishing.</p>
+</article>
+<article class="item" id="context-bambu-lab-tops-entry-level-printer-market" data-sector="manufacturing" data-jur="Industry" data-kind="report" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Industry</span><span>report</span><time datetime="2026-04-19">Apr 19, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.tomshardware.com/3d-printing/bambu-lab-overtakes-creality-as-the-worlds-top-selling-budget-3d-printer-brand" rel="noopener">CONTEXT: Bambu Lab tops entry-level printer market</a></h3>
+  <div class="status">Status: Published</div>
+  <p>Full-year 2025 data show entry-level printer shipments up 26%, with Bambu Lab holding 37% of the sub-$2,500 segment after passing Creality. Earlier 2025 data showed Chinese firms shipping about 95% of entry-level machines worldwide.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Most Florida hobby and small-business printers come from Chinese vendors, so China-focused policy directly affects them.</p>
+</article>
+<article class="item" id="make-newsletter-is-3d-printing-the-problem" data-sector="hobby" data-jur="National" data-kind="news" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>news</span><time datetime="2026-04-18">Apr 18, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://makethings.make.co/p/new-post-ed7f" rel="noopener">Make: newsletter, &#x27;Is 3D printing the problem?&#x27;</a></h3>
+  <div class="status">Status: Published</div>
+  <p>Dale Dougherty summarized the California, New York, Washington and Colorado bills and quoted Tobin&#x27;s hearing testimony that printers read G-code, not shapes. He urged makers to write legislators using EFF&#x27;s template letter.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Make: is a signatory and a likely outlet for a guest piece from a Florida maker-official.</p>
+</article>
+<article class="item" id="eff-stop-new-york-s-attack-on-3d-printing" data-sector="firearms" data-jur="New York" data-kind="report" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New York</span><span>report</span><time datetime="2026-04-16">Apr 16, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.eff.org/deeplinks/2026/04/stop-new-yorks-attack-3d-printing" rel="noopener">EFF: Stop New York&#x27;s attack on 3D printing</a></h3>
+  <div class="status">Status: Published Apr 16, 2026</div>
+  <p>The Electronic Frontier Foundation argues print-blocking cannot work because files are easily altered, and that fuzzy matching would block lawful parts. It also argues cloud scanning threatens privacy and trade secrets, and that big-state mandates become national standards.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It gives Florida conservatives a non-gun, civil-liberties ally for a broad maker-rights coalition.</p>
+</article>
+<article class="item" id="eff-analysis-the-dangers-of-california-s-legislation-to" data-sector="hobby" data-jur="California" data-kind="report" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>California</span><span>report</span><time datetime="2026-04-13">Apr 13, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.eff.org/deeplinks/2026/04/dangers-californias-legislation-censor-3d-printing" rel="noopener">EFF analysis: The Dangers of California&#x27;s Legislation to Censor 3D Printing</a></h3>
+  <div class="status">Status: Published</div>
+  <p>EFF argued AB 2047 would mandate &#x27;censorware,&#x27; make open-source firmware illegal, enable DRM-style lock-in and planned obsolescence, and favor large incumbents. It also warned that a firearm file database could grow into copyright or speech enforcement.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Supplies technical and civil-liberties arguments a Florida conservative can reframe as privacy, small business and anti-surveillance points.</p>
+</article>
+<article class="item" id="l3harris-uses-am-to-cut-satellite-thruster-lead-times-in" data-sector="manufacturing" data-jur="Florida" data-kind="news" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>news</span><time datetime="2026-04-13">Apr 13, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.l3harris.com/newsroom/editorial/2026/04/accelerating-production-national-security-space-assets-additive" rel="noopener">L3Harris uses AM to cut satellite thruster lead times in Florida</a></h3>
+  <div class="status">Status: Ongoing</div>
+  <p>L3Harris prints niobium thruster nozzles, manifolds and combustion chambers at its Daytona Beach site and RL10 combustion chambers in West Palm Beach. It aims to cut up to 12 months from an average 18-month delivery time for national-security space thrusters.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A primary-source Florida example of AM speeding up defense production.</p>
+</article>
+<article class="item" id="atf-final-rule-2021r-05f-frame-or-receiver-current-admin" data-sector="firearms" data-jur="Federal" data-kind="rule" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>rule</span><time datetime="2026-04-09">Apr 9, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.ammoland.com/2026/04/doj-reverse-course-again-on-frames-receivers-rule-new-rewrite-coming/" rel="noopener">ATF Final Rule 2021R-05F (Frame or Receiver) — current administration posture</a></h3>
+  <div class="status">Status: In effect; rewrite reported, not published</div>
+  <p>The 2022 rule regulating readily completable frames and kits remains in force. In April 2026 DOJ reportedly reversed course twice and now says a rewrite is forthcoming that may treat metal and polymer kits differently. No proposed rule has appeared in the Federal Register.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Federal changes would directly change what Floridians can buy and build without serialization.</p>
+</article>
+<article class="item" id="fast-company-lawmakers-want-to-restrict-3d-printing-crit" data-sector="hobby" data-jur="National" data-kind="news" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>news</span><time datetime="2026-04-07">Apr 7, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.fastcompany.com/91522293/lawmakers-want-to-restrict-3d-printing-to-stop-ghost-guns-critics-say-it-wont-work" rel="noopener">Fast Company: Lawmakers want to restrict 3D printing; critics say it won&#x27;t work</a></h3>
+  <div class="status">Status: Published</div>
+  <p>Fast Company surveyed print-blocker proposals in Washington, California and New York. It quoted iFixit&#x27;s Kyle Wiens calling the problem partly imaginary and an NYU researcher predicting little or no effect on gun production.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Shows mainstream business media framing the issue as questionable tech policy, a frame that suits a business-minded Florida Republican.</p>
+</article>
+<article class="item" id="washington-hb-2320-2026-digital-firearm-code-and-3d-prin" data-sector="firearms" data-jur="Washington" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Washington</span><span>law</span><time datetime="2026-03-24">Mar 24, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2320.pdf" rel="noopener">Washington HB 2320 (2026): digital firearm code and 3D printing/CNC restrictions</a></h3>
+  <div class="status">Status: Enacted Mar 24, 2026</div>
+  <p>HB 2320 bans distributing digital firearm manufacturing code to unlicensed people and limits printing or milling of frames and receivers to licensed manufacturers. It creates a rebuttable presumption of unlawful intent from merely possessing such code. It also bans selling printers or mills marketed for gun-making.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Its possession-equals-intent presumption is a key due-process concern Florida should reject.</p>
+</article>
+<article class="item" id="tampa-cdc-3d-printed-affordable-housing-projects" data-sector="manufacturing" data-jur="Florida" data-kind="news" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>news</span><time datetime="2026-03-15">Mar 15, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.yahoo.com/news/articles/tampa-3d-printing-being-used-160000843.html" rel="noopener">Tampa CDC 3D-printed affordable housing projects</a></h3>
+  <div class="status">Status: Under construction</div>
+  <p>The Corporation to Develop Communities of Tampa started Tampa&#x27;s first 3D-printed home and an 18-home development in which four homes are printed, with $2.4M from Hillsborough County. It aims for 80 to 100 affordable homes a year. The date is approximate (March 2026).</p>
+  <p class="fl"><span class="flk">Florida angle</span>Shows local governments putting money into printed housing while statewide code adoption is still unsettled.</p>
+</article>
+<article class="item" id="florida-sb-528-2026-chief-manufacturing-officer-and-work" data-sector="manufacturing" data-jur="Florida" data-kind="bill" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>bill</span><time datetime="2026-03-13">Mar 13, 2026</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.flsenate.gov/Session/Bill/2026/528" rel="noopener">Florida SB 528 (2026): Chief Manufacturing Officer and workforce grants</a></h3>
+  <div class="status">Status: Died in Appropriations March 13, 2026</div>
+  <p>Would have created a Chief Manufacturing Officer at FloridaCommerce and a Manufacturers&#x27; Workforce Development Grant Program run with FloridaMakes, funded from the Economic Development Trust Fund. It died during budget negotiations.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A strong candidate to refile in 2027 with an explicit additive manufacturing credential component.</p>
+</article>
+<article class="item" id="mn-hf-3407-2026" data-sector="firearms" data-jur="Minnesota" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Minnesota</span><span>bill</span><time datetime="2026-03-05">Mar 5, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://revisor.mn.gov/bills/94/2026/0/HF/3407?body=House" rel="noopener">Minnesota HF 3407 (2026) — ghost guns, 3D printing limited to licensed manufacturers</a></h3>
+  <div class="status">Status: Died in House Public Safety committee (no action after Mar 5, 2026); Senate companion SF 3661</div>
+  <p>House bill introduced Feb 17, 2026 that would ban sale and possession of unserialized firearms, confine firearm 3D printing to federally licensed manufacturers, and bar distribution of digital firearm design files. It drew 22 DFL authors but never received a committee hearing before the 2026 session ended.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Shows the file-distribution and licensed-only printing model spreading beyond coastal states — a template Florida should expect to see filed as a ghost-gun bill in 2027.</p>
+</article>
+<article class="item" id="joel-telling-invites-lawmakers-to-visit-his-print-farm" data-sector="hobby" data-jur="Washington" data-kind="news" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>Washington</span><span>news</span><time datetime="2026-02-17">Feb 17, 2026</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://3dprint.com/323977/3d-printing-nerd-challenges-lawmakers-to-visit-a-working-print-farm-before-banning-tech/" rel="noopener">Joel Telling invites lawmakers to visit his print farm</a></h3>
+  <div class="status">Status: Published</div>
+  <p>3D Printing Nerd host Joel Telling, who runs a 50+ printer farm, invited Washington legislators to see what printers can and cannot do. He said a computer cannot tell what a raw shape is for. No lawmakers had accepted at the time of reporting.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Josiah can make the Florida version of this offer to the Brevard delegation: an open-house visit to a working Florida print shop.</p>
+</article>
+<article class="item" id="wohlers-report-2026-am-industry-reaches-24-2b" data-sector="manufacturing" data-jur="Industry" data-kind="report" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Industry</span><span>report</span><time datetime="2026-02-17">Feb 17, 2026</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.3dnatives.com/en/wohlers-report-2026-17022026/" rel="noopener">Wohlers Report 2026: AM industry reaches $24.2B</a></h3>
+  <div class="status">Status: Published</div>
+  <p>The global AM industry grew 10.9% to about $24.2B in 2025. Printing services grew fastest and are now about half the market, while machine sales grew 3.6%. Defense was the largest revenue sector, and Asia-Pacific grew far faster than the Americas.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Defense and aerospace lead demand, which matches the Space Coast&#x27;s industrial base.</p>
+</article>
+<article class="item" id="defense-distributed-saf-v-attorney-general-of-new-jersey" data-sector="firearms" data-jur="New Jersey" data-kind="case" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New Jersey</span><span>case</span><time datetime="2026-02-12">Feb 12, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www2.ca3.uscourts.gov/opinarch/233058p.pdf" rel="noopener">Defense Distributed &amp; SAF v. Attorney General of New Jersey (3d Cir. No. 23-3058)</a></h3>
+  <div class="status">Status: Decided Feb 12, 2026; cert petition No. 26-184 pending</div>
+  <p>The Third Circuit held that purely functional code is not covered by the First Amendment and that plaintiffs had not pled expressive use. It affirmed dismissal of the challenge to New Jersey&#x27;s file-distribution law. SAF&#x27;s cert petition alleges a split with the Sixth Circuit, and New Jersey&#x27;s response is due Nov. 25, 2026.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A Supreme Court grant would set national code-as-speech rules for any future Florida file bill.</p>
+</article>
+<article class="item" id="people-v-gatalog-foundation-inc-s-f-superior-court" data-sector="firearms" data-jur="California" data-kind="case" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>California</span><span>case</span><time datetime="2026-02-06">Feb 6, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.kpbs.org/news/public-safety/2026/02/09/california-sues-websites-that-publish-blueprints-for-3d-printer-ghost-guns" rel="noopener">People v. Gatalog Foundation Inc. (S.F. Superior Court)</a></h3>
+  <div class="status">Status: Pending — filed Feb 2026</div>
+  <p>AG Bonta and S.F. City Attorney Chiu sued two online publishers of firearm design files under California&#x27;s digital-code and firearm-product laws. The state argues the files let prohibited people build untraceable guns.</p>
+  <p class="fl"><span class="flk">Florida angle</span>One defendant is Florida-based, so a California court is reaching into Florida publishers&#x27; activity.</p>
+</article>
+<article class="item" id="washington-hb-2321-2026-printer-blueprint-detection-mand" data-sector="firearms" data-jur="Washington" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Washington</span><span>bill</span><time datetime="2026-01-20">Jan 20, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.geekwire.com/2026/proposals-take-aim-at-3d-printing-tech-to-strengthen-washington-state-laws-against-ghost-guns/" rel="noopener">Washington HB 2321 (2026): printer blueprint-detection mandate</a></h3>
+  <div class="status">Status: Did not advance (2026)</div>
+  <p>HB 2321 would have required every 3D printer sold in Washington to run a firearm blueprint detection algorithm, with AG verification. The sponsor&#x27;s office called it a conversation starter needing major revision, and industry called it technically impossible.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is an example of a printer mandate stalling once industry explained its feasibility problems.</p>
+</article>
+<article class="item" id="new-jersey-p-l-2025-c-255-a4975-s3894-possession-of-digi" data-sector="firearms" data-jur="New Jersey" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New Jersey</span><span>law</span><time datetime="2026-01-12">Jan 12, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://fastdemocracy.com/bill/nj/2024-2025/bills/NJB00062522" rel="noopener">New Jersey P.L.2025, c.255 (A4975/S3894): possession of digital firearm instructions</a></h3>
+  <div class="status">Status: Enacted Jan 12, 2026</div>
+  <p>This law creates a fourth-degree crime for unlicensed people who possess digital instructions with intent to illegally manufacture a gun. It builds on New Jersey&#x27;s 2018 law barring unlicensed 3D printing of guns and distribution of printable code.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It extends file crimes from distribution to possession, a step Florida civil-liberties allies would oppose.</p>
+</article>
+<article class="item" id="ny-s3562-a2228-background-check-to-buy-a-3d-printer" data-sector="firearms" data-jur="New York" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New York</span><span>bill</span><time datetime="2026-01-07">Jan 7, 2026</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://nysenate.gov/legislation/bills/2025/S3562" rel="noopener">NY S3562 / A2228: background check to buy a 3D printer</a></h3>
+  <div class="status">Status: Pending — Senate Codes</div>
+  <p>Sen. Cordell Cleare&#x27;s bill would require a DCJS criminal background check before sale of any 3D printer capable of producing firearms. It would bar sales to anyone disqualified from a firearm license. It was re-referred to Codes in January 2026 with no further action.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It shows how far printer regulation can go, treating a general-purpose tool like a firearm purchase.</p>
+</article>
+<article class="item" id="fy2026-ndaa-sec-849-dod-ban-on-covered-nation-am-machine" data-sector="manufacturing" data-jur="Federal" data-kind="law" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>law</span><time datetime="2025-12-18">Dec 18, 2025</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.tctmagazine.com/ndaa-dod-prohibited-from-using-or-procuring-additive-manufacturing-systems-made-or-networked-through-china-russia-iran-north-korea/" rel="noopener">FY2026 NDAA Sec. 849: DoD ban on covered-nation AM machines</a></h3>
+  <div class="status">Status: Enacted Dec. 18, 2025 (P.L. 119-60); procurement ban effective ~Dec. 18, 2026</div>
+  <p>Bars DoD from buying or operating 3D printers made, software-developed, or networked through China, Russia, Iran or North Korea, or supplied by entities under their control. Exceptions cover intelligence, electronic warfare, testing and training. It does not ban buying parts printed on such machines, and it is not a consumer ban.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Defense suppliers on the Space Coast that use Chinese machines for DoD work need compliant equipment, which favors U.S. and allied printer makers and the shops that run them.</p>
+</article>
+<article class="item" id="fy2026-ndaa-secs-1841-1842-1846-civil-reserve-manufactur" data-sector="manufacturing" data-jur="Federal" data-kind="law" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>law</span><time datetime="2025-12-18">Dec 18, 2025</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://platform.wohlersassociates.com/insights/ndaa-defense-policy-am-market-signals" rel="noopener">FY2026 NDAA Secs. 1841/1842/1846: Civil Reserve Manufacturing Network and AM qualification</a></h3>
+  <div class="status">Status: Enacted; cross-service gap reviews due Sept. 30, 2026, and guidance due Sept. 30, 2027 (per Wohlers analysis)</div>
+  <p>Creates a reserve network of commercial manufacturers DoD can activate in a crisis, backed by a national registry of AM capacity. Requires a review of readiness parts that could move to AM within 24 months. Directs cross-service process-based qualification (&#x27;qualify the process, not the part&#x27;). Section details come from a trade analysis and still need checking against the law text.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Brevard machine and print shops could enroll in the registry and qualify for defense work without a separate qualification for each part.</p>
+</article>
+<article class="item" id="everytown-city-crime-gun-recovery-report-3d-printed-reco" data-sector="firearms" data-jur="Federal" data-kind="report" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>report</span><time datetime="2025-12-17">Dec 17, 2025</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://everytownsupportfund.org/press/everytown-releases-annual-crime-gun-recovery-report-highlighting-spike-in-glock-pistol-recoveries-rise-in-3d-printed-firearms-and-machine-gun-conversion-devices/" rel="noopener">Everytown city crime-gun recovery report (3D-printed recoveries)</a></h3>
+  <div class="status">Status: Published Dec 17, 2025</div>
+  <p>Everytown says 3D-printed gun recoveries rose nearly 1,000% over five years in 20 cities. Fast Company reports this as about 325 recoveries in 2024 against roughly 350,000 crime guns surveyed over 2020-24. The sample is voluntary and comes from an advocacy group.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It frames the scale honestly as rapid growth from a very small base, well under 1% of crime guns.</p>
+</article>
+<article class="item" id="fcc-withdraws-recognition-of-china-based-device-test-lab" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2025-09-30">Sep 30, 2025</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.fabbaloo.com/?p=232704" rel="noopener">FCC withdraws recognition of China-based device test labs</a></h3>
+  <div class="status">Status: Enforcement actions ongoing</div>
+  <p>The FCC denied or withdrew authority from about 15 China-based labs it considers adversary-controlled, and it has proposed moving device testing out of China by 2028. Trade press expects slower certification and launch timelines for imported printers. The date is approximate (September 2025).</p>
+  <p class="fl"><span class="flk">Florida angle</span>This could delay new consumer printer models reaching Florida hobbyists and small businesses.</p>
+</article>
+<article class="item" id="section-232-investigation-of-robotics-and-industrial-mac" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2025-09-02">Sep 2, 2025</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.govinfo.gov/content/pkg/FR-2025-09-26/html/2025-18749.htm" rel="noopener">Section 232 investigation of robotics and industrial machinery imports</a></h3>
+  <div class="status">Status: Investigation initiated; comments closed Oct. 17, 2025; outcome not confirmed</div>
+  <p>Commerce opened a national-security investigation into imported robots and programmable, computer-controlled machinery that could lead to tariffs or quotas. The scope list names CNC equipment but does not name 3D printers, and the definition is open-ended.</p>
+  <p class="fl"><span class="flk">Florida angle</span>If the scope is read to include printers, Florida shops that rely on low-cost Chinese machines could face higher costs.</p>
+</article>
+<article class="item" id="thingiverse-removes-functional-gun-files-after-manhattan" data-sector="hobby" data-jur="New York" data-kind="news" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>New York</span><span>news</span><time datetime="2025-07-23">Jul 23, 2025</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.theregister.com/2025/07/23/thingiverse_drops_3d_gun_designs" rel="noopener">Thingiverse removes functional gun files after Manhattan DA request</a></h3>
+  <div class="status">Status: Implemented July 2025</div>
+  <p>After pressure from Manhattan DA Alvin Bragg, Thingiverse strengthened its ban on functional firearms and critical parts and added AI-assisted flagging, with humans making the final takedown decision. Props, airsoft and toy replicas remain allowed.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Shows that platform-level moderation already exists without a statute, undercutting the case for state printer mandates.</p>
+</article>
+<article class="item" id="one-big-beautiful-bill-act-permanent-100-bonus-depreciat" data-sector="manufacturing" data-jur="Federal" data-kind="law" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>law</span><time datetime="2025-07-04">Jul 4, 2025</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.bdo.com/insights/industries/manufacturing/incentivizing-production-what-the-obbba-means-for-manufacturing" rel="noopener">One Big Beautiful Bill Act: permanent 100% bonus depreciation, R&amp;D expensing, 168(n)</a></h3>
+  <div class="status">Status: Enacted July 4, 2025</div>
+  <p>Permanently restores 100% first-year expensing for equipment such as printers, permanently restores immediate expensing of domestic R&amp;D, and creates a new 100% write-off for factory buildings started before 2029. It also makes the pass-through deduction permanent.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida LLC and S-corp print shops can write off new printers in the year they buy them.</p>
+</article>
+<article class="item" id="florida-statutes-s-790-33-field-preemption-of-firearms-r" data-sector="firearms" data-jur="Florida" data-kind="law" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>law</span><time datetime="2025-07-01">Jul 1, 2025</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://www.flsenate.gov/Laws/Statutes/2025/790.33" rel="noopener">Florida Statutes s. 790.33: field preemption of firearms regulation</a></h3>
+  <div class="status">Status: In force</div>
+  <p>The Legislature occupies the whole field of firearm and ammunition regulation, expressly including manufacture, and voids local rules. Officials who knowingly violate it face fines up to $5,000 and removal, and challengers recover fees and up to $100,000 in damages.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Brevard and its cities cannot regulate 3D-printed guns locally; any change must come from Tallahassee.</p>
+</article>
+<article class="item" id="3d-printed-gun-safety-act-of-2025-s-2165-h-r-4143" data-sector="firearms" data-jur="Federal" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>bill</span><time datetime="2025-06-25">Jun 25, 2025</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.govinfo.gov/content/pkg/BILLS-119s2165is/html/BILLS-119s2165is.htm" rel="noopener">3D Printed Gun Safety Act of 2025 (S. 2165 / H.R. 4143)</a></h3>
+  <div class="status">Status: Pending — Senate Judiciary</div>
+  <p>Sen. Markey&#x27;s bill, with 21 Democratic cosponsors, would make it a federal crime to knowingly distribute online digital files that can program a 3D printer to make a gun or finish a frame. There has been no committee action in the 119th Congress.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A federal file ban would override Florida&#x27;s permissive approach, so Florida&#x27;s congressional delegation is the firewall.</p>
+</article>
+<article class="item" id="florida-hb-65-sb-252-sb-1096-2025-unserialized-guns-and" data-sector="firearms" data-jur="Florida" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>bill</span><time datetime="2025-06-16">Jun 16, 2025</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.flsenate.gov/Session/Bill/2025/65" rel="noopener">Florida HB 65 / SB 252 / SB 1096 (2025): unserialized guns and 3D printer/CNC limits</a></h3>
+  <div class="status">Status: Died — HB withdrawn Feb 24, 2025; SBs died Jun 16, 2025</div>
+  <p>Rep. Hunschofsky&#x27;s HB 65 combined universal background checks with bans on unfinished frames and certain uses of 3D printers and CNC mills. Sen. Polsky&#x27;s similar Senate bills banned unserialized firearms. All died without hearings.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the most recent Florida attempt to touch 3D printers and a likely model for 2027 refiling.</p>
+</article>
+<article class="item" id="etsy-creativity-standards-require-original-designs-for-3" data-sector="hobby" data-jur="National" data-kind="rule" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>rule</span><time datetime="2025-06-14">Jun 14, 2025</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.tomshardware.com/3d-printing/etsy-cracks-down-on-3d-printed-products-new-rules-exclude-many-3d-printed-items-from-listings" rel="noopener">Etsy Creativity Standards require original designs for 3D-printed items</a></h3>
+  <div class="status">Status: In effect since June 2025</div>
+  <p>Etsy revised its House Rules so 3D-printed items must be made from the seller&#x27;s own original design. That likely excludes items printed from purchased or licensed files. Enforcement details were not announced.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Directly affects Florida Etsy print sellers such as Kitty Cabal and is a concrete small-business example of private rules shaping the maker economy.</p>
+</article>
+<article class="item" id="frontiers-in-public-health-study-on-3d-printer-nanoparti" data-sector="hobby" data-jur="National" data-kind="report" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Hobby &amp; makers</span><span>National</span><span>report</span><time datetime="2025-04-09">Apr 9, 2025</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.frontiersin.org/articles/10.3389/fpubh.2025.1582690/full" rel="noopener">Frontiers in Public Health study on 3D printer nanoparticle emissions</a></h3>
+  <div class="status">Status: Published</div>
+  <p>A 2025 modeling study found particle emissions vary by filament and temperature, with ASA, ABS and PETG highest in an enclosed scenario. It recommends ventilation, enclosures, filtration and lower temperatures, while stressing that real risk depends on exposure conditions.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida schools and makerspaces can be offered voluntary ventilation best practices, letting a Republican lead on safety without new mandates.</p>
+</article>
+<article class="item" id="people-v-coast-runner-industries-san-diego-superior-cour" data-sector="firearms" data-jur="California" data-kind="case" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>California</span><span>case</span><time datetime="2025-04-03">Apr 3, 2025</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://giffords.org/lawcenter/lawsuit/california-v-coast-runner-holding-ghost-gun-companies-accountable/" rel="noopener">People v. Coast Runner Industries (San Diego Superior Court)</a></h3>
+  <div class="status">Status: Pending — PI granted Apr 3, 2025</div>
+  <p>San Diego County, with Giffords as counsel, sued a desktop CNC mill maker under California&#x27;s machine-sales ban. The court rejected the company&#x27;s First Amendment anti-SLAPP motion and enjoined sales into California while the case proceeds.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It shows how &#x27;tool&#x27; bans reach general-purpose machining equipment of the kind Space Coast shops use.</p>
+</article>
+<article class="item" id="bondi-v-vanderstok-no-23-852-u-s-supreme-court" data-sector="firearms" data-jur="Federal" data-kind="case" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>case</span><time datetime="2025-03-26">Mar 26, 2025</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.supremecourt.gov/opinions/24pdf/604us2r20_q8l1.pdf" rel="noopener">Bondi v. VanDerStok, No. 23-852 (U.S. Supreme Court)</a></h3>
+  <div class="status">Status: Decided Mar 26, 2025 (7-2)</div>
+  <p>The Court held that ATF&#x27;s 2022 frame/receiver rule is not facially inconsistent with the Gun Control Act, because some parts kits and unfinished frames count as firearms. It left as-applied challenges open. Justices Thomas and Alito dissented.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Federal serialization rules for kits already apply in Florida, which undercuts claims that the state must act.</p>
+</article>
+<article class="item" id="relativity-space-terran-r-to-launch-from-cape-canaveral" data-sector="manufacturing" data-jur="Florida" data-kind="news" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>news</span><time datetime="2025-03-07">Mar 7, 2025</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.relativityspace.com/press-release/2025/3/7/rycbar123" rel="noopener">Relativity Space Terran R to launch from Cape Canaveral LC-16</a></h3>
+  <div class="status">Status: Launches targeted for late 2026</div>
+  <p>Relativity is building Terran R flight hardware in Long Beach for launches from Launch Complex 16. Its Aeon R engines use powder-bed fusion and wire-arc additive manufacturing from its Stargate platform.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Brings an AM-intensive launch vehicle to the Space Coast.</p>
+</article>
+<article class="item" id="brevard-county-legislative-delegation-annual-public-meet" data-sector="general" data-jur="Florida" data-kind="event" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">General</span><span>Florida</span><span>event</span><time datetime="2025-01-29">Jan 29, 2025</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://spacecoastdaily.com/2024/12/rep-tyler-sirois-sets-legislative-delegation-meeting-for-january-29-in-merritt-island" rel="noopener">Brevard County Legislative Delegation annual public meeting</a></h3>
+  <div class="status">Status: 2027-cycle date not yet announced</div>
+  <p>Brevard&#x27;s state legislators hold one public meeting before each session. Local governments present first, then civic groups and the public, who must file an Appearance Request Form about a week ahead. The 2025 meeting was at Cocoa City Hall and livestreamed.</p>
+  <p class="fl"><span class="flk">Florida angle</span>The most direct venue for Josiah to put a &#x27;no tool mandates&#x27; maker-rights request on the public record with his own delegation.</p>
+</article>
+<article class="item" id="atf-nfcta-vol-privately-made-firearms-recoveries-2017-20" data-sector="firearms" data-jur="Federal" data-kind="report" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>report</span><time datetime="2025-01-08">Jan 8, 2025</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.justice.gov/archives/opa/pr/justice-department-announces-atfs-publication-final-volume-national-firearms-commerce-and" rel="noopener">ATF NFCTA Vol. — privately made firearms recoveries 2017–2023</a></h3>
+  <div class="status">Status: Published Jan 8, 2025</div>
+  <p>ATF reported suspected privately made firearms recovered and reported rose from 1,629 in 2017 to 27,490 in 2023, about 92,700 in total, linked to roughly 1,700 homicides. The data do not separate 3D-printed guns from kit-built guns, and growth flattened in 2023.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the headline number both sides cite, and Florida briefers should stress that it is not a 3D-printing statistic.</p>
+</article>
+<article class="item" id="melbourne-habitat-for-humanity-3d-printed-homes-apis-cor" data-sector="manufacturing" data-jur="Florida" data-kind="news" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>news</span><time datetime="2024-12-10">Dec 10, 2024</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.wuwf.org/florida-news/2024-12-10/space-coast-home-to-3-d-printed-affordable-homes" rel="noopener">Melbourne Habitat for Humanity 3D-printed homes (Apis Cor)</a></h3>
+  <div class="status">Status: Built</div>
+  <p>Melbourne-based Apis Cor printed Habitat for Humanity&#x27;s first 3D-printed affordable homes in Central Florida with local nonprofit partners. The units are leased to households earning 30 to 50% of area median income.</p>
+  <p class="fl"><span class="flk">Florida angle</span>A Brevard example of printed, hurricane-resistant affordable housing.</p>
+</article>
+<article class="item" id="floridamakes-mep-award-renewal" data-sector="manufacturing" data-jur="Florida" data-kind="program" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>program</span><time datetime="2024-09-26">Sep 26, 2024</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.nist.gov/news-events/news/2024/09/nist-announces-award-manufacturing-extension-center-florida" rel="noopener">FloridaMakes MEP award renewal</a></h3>
+  <div class="status">Status: Awarded; 5-year performance period</div>
+  <p>NIST renewed FloridaMakes as Florida&#x27;s Manufacturing Extension Partnership center at about $5.3M a year, roughly $25.6M over five years. In FY2023 it reported $295M in new or retained sales and 2,367 jobs created or retained.</p>
+  <p class="fl"><span class="flk">Florida angle</span>The main state channel for technical help to small manufacturers, including 3D print shops.</p>
+</article>
+<article class="item" id="bis-export-controls-on-metal-additive-manufacturing-equi" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2024-09-05">Sep 5, 2024</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.bis.gov/press-release/department-commerce-implements-controls-quantum-computing-other-advanced-technologies-alongside" rel="noopener">BIS export controls on metal additive manufacturing equipment</a></h3>
+  <div class="status">Status: Interim final rule in effect</div>
+  <p>Commerce added export controls, coordinated with allies, on equipment, components, software and technology for producing metal parts by AM, alongside quantum and semiconductor items. Countries with equivalent controls can use a license exception.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida metal-AM firms that export machines or technical data need to check licensing requirements.</p>
+</article>
+<article class="item" id="oregon-hb-2005-2023-ghost-guns-and-undetectable-firearms" data-sector="firearms" data-jur="Oregon" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Oregon</span><span>law</span><time datetime="2024-09-01">Sep 1, 2024</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.opb.org/article/2023/06/21/oregon-legislature-passes-scaled-back-firearms-law-ghot-guns/" rel="noopener">Oregon HB 2005 (2023): ghost guns and undetectable firearms</a></h3>
+  <div class="status">Status: Enacted 2023; penalties from Sep 1, 2024</div>
+  <p>HB 2005 brings unfinished frames and receivers under serialization rules and makes unserialized guns a fine-only violation. It makes making or selling undetectable guns, such as all-plastic printed guns, a felony.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Its focus on detectability tracks existing federal law, which supports the &#x27;already illegal&#x27; argument.</p>
+</article>
+<article class="item" id="reason-foundation-3d-printed-homes-and-regulatory-barrie" data-sector="manufacturing" data-jur="Industry" data-kind="report" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Industry</span><span>report</span><time datetime="2024-08-13">Aug 13, 2024</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://reason.org/commentary/3d-printed-homes-advancements-in-technology-and-remaining-challenges" rel="noopener">Reason Foundation: 3D-printed homes and regulatory barriers</a></h3>
+  <div class="status">Status: Published</div>
+  <p>Argues that an unclear legal framework, patchwork local codes and outdated liability rules hold back 3D-printed housing. It recommends clear standards, consistent code adoption and lower barriers to new building technologies.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Supports making Appendix AW and ICC 1150 consistent statewide in Florida.</p>
+</article>
+<article class="item" id="massachusetts-ch-135-of-2024-h-4885-serialization-regist" data-sector="firearms" data-jur="Massachusetts" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Massachusetts</span><span>law</span><time datetime="2024-07-25">Jul 25, 2024</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.mass.gov/news/governor-healey-signs-gun-safety-legislation-cracking-down-on-ghost-guns-strengthening-violence-prevention" rel="noopener">Massachusetts Ch. 135 of 2024 (H.4885): serialization, registration and 3D printing limits</a></h3>
+  <div class="status">Status: Enacted Jul 25, 2024</div>
+  <p>The 2024 omnibus requires all firearms to be serialized and registered in a state system, and bars unlicensed people from 3D printing guns. It also creates crimes for making or selling untraceable firearms.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It pairs ghost-gun rules with a statewide registry, which Florida law expressly rejects.</p>
+</article>
+<article class="item" id="america-makes-afrl-cooperative-agreement-ceiling-increas" data-sector="manufacturing" data-jur="Federal" data-kind="program" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>program</span><time datetime="2023-11-15">Nov 15, 2023</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://3dprint.com/305054/america-makes-and-ncdmm-funding-now-tops-729m-for-american-3d-printing-and-beyond/" rel="noopener">America Makes / AFRL cooperative agreement ceiling increase</a></h3>
+  <div class="status">Status: Active</div>
+  <p>In 2023 the Air Force Research Laboratory raised the government share of America Makes&#x27; cooperative agreement to $483M over seven years, and the Army raised NCDMM&#x27;s contract ceiling to more than $246M. America Makes uses these funds for competitive AM project calls, including supplier qualification for DoD.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida universities and firms can join America Makes and compete for project-call funding.</p>
+</article>
+<article class="item" id="california-ab-1089-ch-243-stats-2023-3d-printers-and-cnc" data-sector="firearms" data-jur="California" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>California</span><span>law</span><time datetime="2023-09-26">Sep 26, 2023</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://calmatters.digitaldemocracy.org/bills/ca_202320240ab1089" rel="noopener">California AB 1089 (Ch. 243, Stats. 2023): 3D printers and CNC mills as firearm-manufacturing tools</a></h3>
+  <div class="status">Status: Enacted Sep 26, 2023</div>
+  <p>AB 1089 requires a state manufacturer license to make guns with 3D printers or CNC mills, and extends sales limits to printers whose primary function is gun-making. It also creates strict civil liability for distributing digital firearm code to unlicensed people, with penalties up to $25,000 per violation.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Its civil-liability provisions are now being used against Florida-based file publishers (see CTRLPEW v. Chiu).</p>
+</article>
+<article class="item" id="nsf-engines-award-accelerating-additive-manufacturing-in" data-sector="manufacturing" data-jur="Florida" data-kind="program" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Florida</span><span>program</span><time datetime="2023-05-15">May 15, 2023</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://3dprint.com/300244/nsf-awards-1-million-to-astro-america-to-expand-3d-printing-in-florida/amp/" rel="noopener">NSF Engines award: Accelerating Additive Manufacturing in Florida</a></h3>
+  <div class="status">Status: Awarded (development stage)</div>
+  <p>NSF gave ASTRO America a $1M planning award under the CHIPS and Science Act Regional Innovation Engines program to pilot AM Forward in Florida. Partners include UF, the FAMU-FSU College of Engineering and Sintavia. Engines that advance to the full stage can receive much larger multi-year funding.</p>
+  <p class="fl"><span class="flk">Florida angle</span>This is the state&#x27;s main federally backed AM ecosystem effort, and Brevard partners could join it.</p>
+</article>
+<article class="item" id="florida-sb-888-2023-firearms-without-a-unique-serial-num" data-sector="firearms" data-jur="Florida" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>bill</span><time datetime="2023-05-05">May 5, 2023</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://flsenate.gov/Session/Bill/2023/888/ByVersion" rel="noopener">Florida SB 888 (2023): Firearms Without a Unique Serial Number</a></h3>
+  <div class="status">Status: Died in committee May 5, 2023</div>
+  <p>Sen. Stewart&#x27;s bill would have required serial numbers on homemade firearms, ordered certain unmarked guns destroyed, and had FDLE issue serial numbers. It died in Criminal Justice.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It would have created a de facto FDLE registry of homemade guns.</p>
+</article>
+<article class="item" id="am-forward-public-private-compact" data-sector="manufacturing" data-jur="Federal" data-kind="program" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>program</span><time datetime="2022-05-06">May 6, 2022</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.thefabricator.com/additivereport/article/additive/white-house-pushes-national-program-to-promote-additive-manufacturing" rel="noopener">AM Forward public-private compact</a></h3>
+  <div class="status">Status: Launched; ongoing via ASTRO America</div>
+  <p>A voluntary White House initiative under which large primes (GE, Honeywell, Lockheed, Raytheon, Siemens Energy) pledged to source more AM parts from small U.S. suppliers and to help train them. No new regulation or mandate is involved.</p>
+  <p class="fl"><span class="flk">Florida angle</span>ASTRO America later piloted AM Forward at the state level in Florida with UF, FAMU-FSU and Sintavia.</p>
+</article>
+<article class="item" id="ny-2021-ghost-gun-laws-beigel-unfinished-receiver-act-we" data-sector="firearms" data-jur="New York" data-kind="law" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>New York</span><span>law</span><time datetime="2021-10-28">Oct 28, 2021</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://giffords.org/lawcenter/state-laws/ghost-guns-in-new-york/" rel="noopener">NY 2021 ghost gun laws (Beigel Unfinished Receiver Act; Webster Untraceable Firearms Act)</a></h3>
+  <div class="status">Status: Enacted Oct 2021 (amended 2022)</div>
+  <p>These laws made selling or possessing unserialized guns and unfinished frames or receivers a crime in New York. They also defined &#x27;unfinished frame or receiver&#x27; and extended prohibited-person rules to major components.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the serialization model behind Florida Democrats&#x27; failed SB 888 (2023) and SB 518 (2024).</p>
+</article>
+<article class="item" id="dod-instruction-5000-93-use-of-additive-manufacturing-in" data-sector="manufacturing" data-jur="Federal" data-kind="rule" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>rule</span><time datetime="2021-06-10">Jun 10, 2021</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.cto.mil/?p=12681" rel="noopener">DoD Instruction 5000.93, Use of Additive Manufacturing in the DoD</a></h3>
+  <div class="status">Status: In effect</div>
+  <p>A binding DoD instruction that sets policy and responsibilities for AM acquisition, contracting, qualification, data management and cybersecurity. It tells program offices how to bring printed parts into the supply chain.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Defines the contracting rules Florida AM suppliers have to meet to sell printed parts to DoD.</p>
+</article>
+<article class="item" id="commerce-bis-export-control-transfer-of-3d-gun-files-ita" data-sector="firearms" data-jur="Federal" data-kind="rule" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>rule</span><time datetime="2021-06-01">Jun 1, 2021</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.govinfo.gov/content/pkg/FR-2020-01-23/html/2020-00573.htm" rel="noopener">Commerce/BIS export-control transfer of 3D gun files (ITAR to EAR)</a></h3>
+  <div class="status">Status: Effective Jun 1, 2021</div>
+  <p>A January 2020 rule moved control of 3D gun technology and software from State Department ITAR to Commerce&#x27;s EAR. This followed the 2018 Defense Distributed settlement and state lawsuits. After the Ninth Circuit lifted an injunction in April 2021, the transfer took effect in June 2021.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It provides background on why file regulation shifted from federal export control to state criminal law.</p>
+</article>
+<article class="item" id="florida-sb-372-2021-three-dimensional-printed-firearms" data-sector="firearms" data-jur="Florida" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>bill</span><time datetime="2021-04-30">Apr 30, 2021</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.flsenate.gov/Session/Bill/2021/372" rel="noopener">Florida SB 372 (2021): Three-dimensional Printed Firearms</a></h3>
+  <div class="status">Status: Died in committee Apr 30, 2021</div>
+  <p>Sen. Stewart refiled the 3D-gun ban, reportedly built around a minimum-metal requirement and limits on certain polymers. It was referred to four committees, had no House companion, and died in Judiciary.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the second failed attempt, a precedent opponents can cite.</p>
+</article>
+<article class="item" id="florida-sb-50-2021-remote-seller-and-marketplace-facilit" data-sector="general" data-jur="Florida" data-kind="law" data-stance="neutral" data-new="0">
+  <div class="meta"><span class="sec">General</span><span>Florida</span><span>law</span><time datetime="2021-04-19">Apr 19, 2021</time><span class="pill st-neutral">neutral</span></div>
+  <h3><a href="https://www.avalara.com/us/en/blog/2021/04/florida-adopts-economic-nexus-and-marketplace-facilitator-law.html" rel="noopener">Florida SB 50 (2021) remote seller and marketplace facilitator law</a></h3>
+  <div class="status">Status: In effect since July 1, 2021</div>
+  <p>Florida requires remote sellers above $100,000 in taxable sales to collect sales tax and makes marketplaces like Etsy and Amazon collect and remit for third-party sellers. Sellers exclude marketplace sales when measuring the threshold.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Defines what Florida 3D-print sellers still owe on direct sales (fairs, own websites) versus marketplace orders.</p>
+</article>
+<article class="item" id="dod-additive-manufacturing-strategy" data-sector="manufacturing" data-jur="Federal" data-kind="report" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Federal</span><span>report</span><time datetime="2021-01-15">Jan 15, 2021</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.cto.mil/?p=12574" rel="noopener">DoD Additive Manufacturing Strategy</a></h3>
+  <div class="status">Status: Published</div>
+  <p>DoD&#x27;s first department-wide AM strategy. It sets five goals: integrate AM into DoD and its industrial base, coordinate efforts, use AM in agile ways, build workforce proficiency, and secure the digital workflow. It is the baseline for later service programs.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Florida&#x27;s large defense and aerospace base, including L3Harris, Northrop Grumman and Lockheed Martin, operates under this framework.</p>
+</article>
+<article class="item" id="florida-sb-310-2020-three-dimensional-printed-firearms" data-sector="firearms" data-jur="Florida" data-kind="bill" data-stance="restrictive" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Florida</span><span>bill</span><time datetime="2020-03-14">Mar 14, 2020</time><span class="pill st-restrictive">restrictive</span></div>
+  <h3><a href="https://www.flsenate.gov/Session/Bill/2020/310" rel="noopener">Florida SB 310 (2020): Three-dimensional Printed Firearms</a></h3>
+  <div class="status">Status: Died in committee Mar 14, 2020</div>
+  <p>Sen. Linda Stewart&#x27;s bill would have banned printing, importing, distributing, selling or possessing certain 3D-printed firearms, with criminal penalties and a surrender-or-destroy mandate. It died in Infrastructure &amp; Security without a hearing.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is Florida&#x27;s first 3D-gun bill and shows the Legislature&#x27;s consistent refusal to act.</p>
+</article>
+<article class="item" id="mercatus-permissionless-innovation-for-3d-printing" data-sector="manufacturing" data-jur="Industry" data-kind="report" data-stance="supportive" data-new="0">
+  <div class="meta"><span class="sec">Manufacturing</span><span>Industry</span><span>report</span><time datetime="2016-06-01">Jun 1, 2016</time><span class="pill st-supportive">supportive</span></div>
+  <h3><a href="https://www.mercatus.org/research/journal-articles/guns-limbs-and-toys-what-future-3d-printing" rel="noopener">Mercatus: permissionless innovation for 3D printing</a></h3>
+  <div class="status">Status: Published</div>
+  <p>Adam Thierer and Adam Marcus argue that policymakers should make permissionless innovation the default for all 3D printing uses and address harms after the fact rather than through prior restraint. It is the main free-market citation against regulating printers themselves.</p>
+  <p class="fl"><span class="flk">Florida angle</span>Provides intellectual backing for Florida to reject printer-control mandates like New York&#x27;s.</p>
+</article>
+<article class="item" id="bernstein-v-u-s-department-of-justice-176-f-3d-1132-9th" data-sector="firearms" data-jur="Federal" data-kind="case" data-stance="protective" data-new="0">
+  <div class="meta"><span class="sec">Firearms</span><span>Federal</span><span>case</span><time datetime="1999-05-06">May 6, 1999</time><span class="pill st-protective">protective</span></div>
+  <h3><a href="https://law.resource.org/pub/us/case/reporter/F3/176/176.F3d.1132.97-16686.html" rel="noopener">Bernstein v. U.S. Department of Justice, 176 F.3d 1132 (9th Cir.)</a></h3>
+  <div class="status">Status: Decided May 6, 1999 (later vacated for en banc — verify)</div>
+  <p>A Ninth Circuit panel held encryption source code expressive and struck export pre-licensing as an unconstitutional prior restraint. The majority stressed the ruling was narrow and did not cover all software. Its precedential weight is limited by later en banc proceedings.</p>
+  <p class="fl"><span class="flk">Florida angle</span>It is the foundational code-as-speech precedent, but Florida briefers should cite it carefully and pair it with Junger.</p>
+</article>
+<div class="empty" id="none" hidden><strong>No items match these filters.</strong> Clear a filter or the search box to see more.</div>
+</section>
+<footer>
+  <span>Each item is found and summarized by an automated weekly scan of legislatures, courts, agencies and the trade press, and links to its primary source. Summaries may lag events or contain errors; check the source before relying on or quoting any item.</span>
+  <span>Stance describes a measure's effect on lawful printing and makers: restrictive limits it, protective shields it, supportive funds or promotes it, neutral does neither.</span>
+  <span>This page covers policy only and never links to firearm design files or build instructions.</span>
+  <span><a href="https://josiahgattle.com/">JosiahGattle.com</a> · Paid for by Josiah Gattle for Brevard Republican State Committeeman.</span>
+</footer>
+</div>
+<script>
+(function(){
+  var sec="all",$=function(i){return document.getElementById(i)},cards=[].slice.call(document.querySelectorAll(".item"));
+  function render(){
+    var j=$("fJur").value,k=$("fKind").value,s=$("fStance").value,q=$("fQ").value.trim().toLowerCase(),nw=$("fNew").checked,shown=0;
+    cards.forEach(function(c){var d=c.dataset,ok=(sec==="all"||d.sector===sec)&&(!j||d.jur===j)&&(!k||d.kind===k)&&(!s||d.stance===s)&&(!nw||d.new==="1")&&(!q||c.textContent.toLowerCase().indexOf(q)>-1);
+      c.hidden=!ok;if(ok)shown++;});
+    $("count").textContent="Showing "+shown+" of "+cards.length;$("none").hidden=shown>0;
+  }
+  [].forEach.call(document.querySelectorAll("#secChips .chip"),function(b){b.addEventListener("click",function(){sec=b.dataset.sec;
+    [].forEach.call(document.querySelectorAll("#secChips .chip"),function(x){x.setAttribute("aria-pressed",String(x===b))});render();})});
+  ["fJur","fKind","fStance","fNew"].forEach(function(id){$(id).addEventListener("change",render)});$("fQ").addEventListener("input",render);
+})();
+</script>
+</body>
+</html>
