@@ -6,12 +6,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Mono:wght@400;500&display=swap">
 <style>
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :root{
   --navy:#0A2463; --navy-d:#071A47; --navy-l:#1B3A82;
   --red:#B22234; --red-d:#8E1A29; --red-l:#F4E3E5;
   --cream:#F7F3E9; --gold:#C9A227; --gold-l:#FBF3DA;
   --green:#16653F; --green-l:#E3F0EA;
-  --ink:#14213D; --body:#3A4560; --muted:#6E7891;
+  --ink:#14213D; --body:#3A4560; --muted:#555E74;
   --line:#DDD8CB; --line-s:#EAE6DB; --white:#fff;
   --sh:0 1px 2px rgba(10,36,99,.07), 0 6px 18px -12px rgba(10,36,99,.28);
 }
@@ -134,7 +135,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
   border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
 .cbody{flex:1 1 auto;min-width:0}
 .cn{font-weight:500;color:var(--ink);font-size:14.8px;line-height:1.3}
-.cn .inc{font-family:"Roboto Mono",monospace;font-size:9.5px;color:var(--gold);
+.cn .inc{font-family:"Roboto Mono",monospace;font-size:9.5px;color:#6B5300;
   letter-spacing:.1em;margin-left:6px;vertical-align:1px}
 .cmeta{font-size:12.5px;color:var(--muted);line-height:1.4;margin-top:2px}
 .cmeta a{color:var(--navy-l)}
@@ -143,7 +144,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 .pp.REP{background:var(--red);color:#fff}
 .pp.DEM{background:#1B4F9C;color:#fff}
 .pp.LPF{background:var(--gold);color:#3E3108}
-.pp.NPA{background:#6E7891;color:#fff}
+.pp.NPA{background:#555E74;color:#fff}
 .pp.NP{background:var(--line-s);color:var(--muted)}
 .pp.UNK{background:repeating-linear-gradient(45deg,#F2EFE6 0 4px,#E8E4D8 4px 8px);
   color:var(--muted);border:1px dashed var(--muted);font-style:italic}
@@ -216,7 +217,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 .qb .ag{border-left:3px solid var(--line);padding-left:11px;margin-bottom:12px}
 .qb .ag h4{color:var(--ink)}
 .qmore{padding:0 15px 12px}
-.qmore summary{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em;
+.qmore summary{padding:3px 0;min-height:24px;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em;
   font-size:11.5px;font-weight:600;color:var(--navy);cursor:pointer;list-style:none}
 .qmore summary::-webkit-details-marker{display:none}
 .qmore summary:before{content:"+ ";color:var(--red)}
@@ -249,7 +250,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 .tl .lb{font-size:14.3px;color:var(--body)}
 .tl li.eday{background:var(--red-l);margin:0 -10px;padding:11px 10px;border-radius:3px}
 .tl li.eday .dt,.tl li.eday .lb{color:var(--red-d);font-weight:600}
-.tl li.past{opacity:.42}
+.tl li.past .dt,.tl li.past .lb{color:var(--muted)}
 .sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:9px;margin-top:11px}
 .site{background:var(--white);border:1px solid var(--line);border-radius:3px;padding:10px 12px}
 .site .n{font-family:Oswald,sans-serif;text-transform:uppercase;font-weight:600;color:var(--navy);font-size:13px}
@@ -331,9 +332,9 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
   background:var(--gold);border-top:1px solid #A8871C;border-bottom:1px solid #A8871C;
   padding:8px 15px}
 .vd .vlbl{font-family:"Roboto Mono",monospace;font-size:9px;letter-spacing:.16em;
-  text-transform:uppercase;color:#54430D;font-weight:600}
+  text-transform:uppercase;color:#3E3108;font-weight:600}
 .vd .vex{font-family:"Roboto Mono",monospace;font-size:9.5px;letter-spacing:.12em;
-  text-transform:uppercase;color:#54430D;border:1px solid #A8871C;padding:1px 6px;border-radius:2px}
+  text-transform:uppercase;color:#3E3108;border:1px solid #A8871C;padding:1px 6px;border-radius:2px}
 .vd.none .vex{color:var(--muted);border-color:var(--line)}
 .vd .vval{font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.09em;font-size:15px;
   text-transform:uppercase;color:#2B2205;line-height:1.1}
@@ -376,17 +377,17 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 /* ---- "Also on the ballot" — muted, collapsed, name and party only ---- */
 .also{border-top:1px solid var(--line-s);background:#FBFAF6}
 .also summary{font-family:"Roboto Mono",monospace;font-size:10px;letter-spacing:.13em;
-  text-transform:uppercase;color:#8A8F98;cursor:pointer;padding:8px 15px;list-style:none;font-weight:500}
+  text-transform:uppercase;color:#555E74;cursor:pointer;padding:8px 15px;list-style:none;font-weight:500}
 .also summary::-webkit-details-marker{display:none}
-.also summary:before{content:"+ ";color:#8A8F98}
+.also summary:before{content:"+ ";color:#555E74}
 .also[open] summary:before{content:"\2013 "}
 .also>.cands.lite{border-top:1px solid var(--line-s)}
-.also .cands.lite li{padding:6px 15px;color:#8A8F98;background:none}
+.also .cands.lite li{padding:6px 15px;color:#555E74;background:none}
 .also .cands.lite li.isrep{background:linear-gradient(90deg,var(--red) 0 3px,transparent 3px)}
-.also .cands.lite .cn{font-size:13.5px;font-weight:400;color:#6E7891}
+.also .cands.lite .cn{font-size:13.5px;font-weight:400;color:#555E74}
 .also .cands.lite li.isrep .cn{font-weight:600;color:var(--body)}
 .also .cands.lite .pk{width:18px;height:18px;border-width:1.5px}
-.also .cands.lite .pp{opacity:.72;font-size:9px;padding:2px 5px}
+.also .cands.lite .pp{opacity:1;font-size:9px;padding:2px 5px}
 .also .cands.lite li.isrep .pp{opacity:1}
 
 /* ---- How I decide ---- */
@@ -442,6 +443,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
       to give one. Built by <b>Josiah Gattle</b>, Republican State Committeeman, Brevard County.</div>
   </header>
 
+  <main id="main">
   <div class="notice" id="notice"></div>
   <div class="stats" id="stats"></div>
 
@@ -465,12 +467,13 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 
   <div class="tabs" id="tabs" role="tablist"></div>
 
-  <div class="pane" id="p-ballot" role="tabpanel"></div>
-  <div class="pane" id="p-decided" role="tabpanel" hidden></div>
-  <div class="pane" id="p-how" role="tabpanel" hidden></div>
-  <div class="pane" id="p-mine" role="tabpanel" hidden></div>
+  <div class="pane" id="p-ballot" role="tabpanel" aria-labelledby="tab-ballot" tabindex="0"></div>
+  <div class="pane" id="p-decided" role="tabpanel" aria-labelledby="tab-decided" tabindex="0" hidden></div>
+  <div class="pane" id="p-how" role="tabpanel" aria-labelledby="tab-how" tabindex="0" hidden></div>
+  <div class="pane" id="p-mine" role="tabpanel" aria-labelledby="tab-mine" tabindex="0" hidden></div>
 
-  <div class="foot" id="foot"></div>
+  </main>
+  <footer class="foot" id="foot"></footer>
 </div>
 
 <script>
@@ -4489,11 +4492,18 @@ function renderTabs(){
     decided:G.decided.filter(function(d){return matchQ(decText(d))}).length,
     how:0, mine:Object.keys(S.picks).length+Object.keys(S.votes).length};
   $("#tabs").innerHTML=TABS.map(function(t){
-    return '<button role="tab" data-tab="'+t.id+'" aria-selected="'+(S.tab===t.id)+'">'+esc(t.label)+
+    return '<button role="tab" id="tab-'+t.id+'" aria-controls="'+t.pane+'" tabindex="'+(S.tab===t.id?0:-1)+'" data-tab="'+t.id+'" aria-selected="'+(S.tab===t.id)+'">'+esc(t.label)+
       (t.id==="how"?"":'<span class="cnt">'+counts[t.id]+'</span>')+'</button>';
   }).join("");
   TABS.forEach(function(t){ $("#"+t.pane).hidden = (S.tab!==t.id); });
 }
+$("#tabs").setAttribute("aria-label","Voter guide sections");
+$("#tabs").addEventListener("keydown",function(e){
+  var keys={ArrowRight:1,ArrowLeft:-1,Home:"first",End:"last"}; if(!(e.key in keys))return;
+  e.preventDefault(); var ids=TABS.map(function(x){return x.id}), i=ids.indexOf(S.tab), k=keys[e.key];
+  i = k==="first"?0 : k==="last"?ids.length-1 : (i+k+ids.length)%ids.length;
+  S.tab=ids[i]; renderTabs(); var nb=document.getElementById("tab-"+S.tab); if(nb) nb.focus();
+});
 $("#tabs").addEventListener("click",function(e){
   var b=e.target.closest("button[data-tab]"); if(!b)return;
   S.tab=b.getAttribute("data-tab"); renderTabs();
@@ -4697,7 +4707,7 @@ function renderBallot(){
     '<button class="btn gold" id="goimg">Save as a picture</button>'+
     '<button class="btn ghost" id="reseed">Reset to my picks</button></div></div>';
   items.forEach(function(it){
-    if(it.sec!==sec){ sec=it.sec; clusterOpen=null; out+='<div class="sech">'+esc(sec)+'</div>'; }
+    if(it.sec!==sec){ sec=it.sec; clusterOpen=null; out+='<h2 class="sech">'+esc(sec)+'</h2>'; }
     if(it.t==="race"){ out+=raceCard(it.o); return; }
     var x=it.o;
     if(x.cluster && clusterOpen!==x.cluster){
@@ -4719,7 +4729,7 @@ function renderBallot(){
 /* ---------- DECIDED pane ---------- */
 function renderDecided(){
   var ds=G.decided.filter(function(d){return matchQ(decText(d))});
-  var out='<div class="card"><div class="hd"><h3>Races that are already over</h3></div><div class="qb">'+
+  var out='<h2 class="vh">Races already decided</h2><div class="card"><div class="hd"><h3>Races that are already over</h3></div><div class="qb">'+
     '<p>Florida law is blunt about this: under section 101.151(7), Florida Statutes, <b>&ldquo;the names of '+
     'unopposed candidates shall not appear on the general election ballot&rdquo;</b> &mdash; and anyone who won '+
     'a majority in the August 18 primary is already elected too. <b>'+(G.decidedRepCount||0)+' registered '+
@@ -4729,7 +4739,7 @@ function renderDecided(){
     'looking for a race that isn’t there.</p></div></div>';
   var sec=null;
   ds.forEach(function(d){
-    if(d.sec!==sec){sec=d.sec; out+='<div class="sech">'+esc(sec)+'</div>';}
+    if(d.sec!==sec){sec=d.sec; out+='<h2 class="sech">'+esc(sec)+'</h2>';}
     var pcls=(d.p||"NP").replace(/[^A-Za-z]/g,"")||"NP";
     var plab=d.p==="REP"?"REPUBLICAN":(d.p==="MIX"?"MIXED":(d.p||"NP"));
     out+='<div class="dec"><div class="t">'+esc(d.title)+'</div>'+
@@ -4743,28 +4753,28 @@ function renderDecided(){
 
 /* ---------- HOW TO VOTE pane ---------- */
 function renderHow(){
-  var out='<div class="sech">Key dates</div><div class="card"><div class="qb" style="padding-bottom:12px"><ul class="tl">'+
+  var out='<h2 class="sech">Key dates</h2><div class="card"><div class="qb" style="padding-bottom:12px"><ul class="tl">'+
     G.dates.map(function(d){
       var n=daysTo(d.d);
       return '<li class="'+(d.kind==="eday"?"eday":"")+(n<0?" past":"")+'">'+
         '<span class="dt">'+esc(dfmt(d.d))+'</span>'+
         '<span class="lb">'+esc(d.label)+(n>=0?'':' <em>(passed)</em>')+'</span></li>';
     }).join("")+'</ul></div></div>';
-  out+='<div class="sech">Early voting &mdash; October 19 to 31</div>'+
+  out+='<h2 class="sech">Early voting &mdash; October 19 to 31</h2>'+
     '<div class="card"><div class="qb"><p>Weekdays 8 a.m. to 6 p.m., weekends 8 a.m. to 4 p.m. '+
     '<b>Any Brevard voter may use any of the four sites</b>, which also serve as secure ballot drop-off '+
     'locations. On Election Day itself you must vote at your own assigned precinct.</p>'+
     '<div class="sites">'+G.evSites.map(function(s){
       return '<div class="site"><div class="n">'+esc(s.name)+'</div><div class="a">'+esc(s.addr)+'</div></div>'
     }).join("")+'</div>'+(G.evNote?'<p style="margin-top:11px">'+esc(G.evNote)+'</p>':"")+'</div></div>';
-  out+='<div class="sech">Three things that trip people up</div><div class="card"><div class="qb">'+
-    '<h4>Mail ballots must be RECEIVED by 7 p.m. on Election Day</h4>'+
+  out+='<h2 class="sech">Three things that trip people up</h2><div class="card"><div class="qb">'+
+    '<h4 role="heading" aria-level="3">Mail ballots must be RECEIVED by 7 p.m. on Election Day</h4>'+
     '<p>Not postmarked &mdash; received, at a Supervisor of Elections office. A ballot mailed on November 2 '+
     'will almost certainly not count. After about October 26, hand-deliver it instead.</p>'+
-    '<h4>The three constitutional amendments need 60%, not a majority</h4>'+
+    '<h4 role="heading" aria-level="3">The three constitutional amendments need 60%, not a majority</h4>'+
     '<p>A 55% yes vote is a defeat. Skipping one of those questions has the same practical effect as voting '+
     'no, so fill in all three.</p>'+
-    '<h4>Judicial retention questions are usually at the very end</h4>'+
+    '<h4 role="heading" aria-level="3">Judicial retention questions are usually at the very end</h4>'+
     '<p>Four of them this year &mdash; one Florida Supreme Court justice and three Fifth District Court of '+
     'Appeal judges. They are easy to miss because they come after everything else. I make no recommendation '+
     'on any of them; state law forbids it of a party officer.</p></div></div>';
@@ -4804,7 +4814,7 @@ function renderMine(){
       'above and this becomes a one-page ballot for your precinct only.</div>';
   var sec=null;
   c.rows.forEach(function(x){
-    if(x.sec!==sec){sec=x.sec; out+='<div class="sech">'+esc(sec)+'</div>'}
+    if(x.sec!==sec){sec=x.sec; out+='<h2 class="sech">'+esc(sec)+'</h2>'}
     var who = x.tier==="T4"
       ? '<span class="blank">— left to you —</span>'+(x.judge?' <span class="badge dist">Gov. '+esc(x.judge.gov)+', '+esc(x.judge.govYear)+'</span>':'')
       : (x.who.length ? x.who.map(function(k){
@@ -4818,7 +4828,7 @@ function renderMine(){
       '</span><span class="c">'+who+'</span></div>';
   });
   c.vrows.forEach(function(x){
-    if(x.sec!==sec){sec=x.sec; out+='<div class="sech">'+esc(sec)+'</div>'}
+    if(x.sec!==sec){sec=x.sec; out+='<h2 class="sech">'+esc(sec)+'</h2>'}
     out+='<div class="mlrow"><span class="r">'+esc(x.q)+'</span>'+
       '<span class="c '+esc(x.v)+'">'+(x.v?esc(x.v):'<span class="blank">— not marked —</span>')+'</span>'+
       (x.rec&&x.v&&x.v!==x.rec?'<span class="badge dist">Josiah says '+esc(x.rec)+'</span>':'')+'</div>';
@@ -4936,7 +4946,7 @@ function printBallot(){
    downloads. A download link is offered too, where the browser allows it. */
 var IMGW=1080, PAD=56;
 var C={navy:"#0A2463",red:"#B22234",ink:"#14213D",body:"#3A4560",
-       muted:"#6E7891",line:"#D8D4C8",gold:"#C9A227",white:"#fff"};
+       muted:"#555E74",line:"#D8D4C8",gold:"#C9A227",white:"#fff"};
 function F(w,sz,fam){return w+" "+sz+"px "+(fam||"Arial,Helvetica,sans-serif")}
 
 /* wrap `txt` to `w` px, returning the lines */
@@ -5022,7 +5032,7 @@ function ballotOps(){
           var lx=PAD+52+ctx.measureText(nl[nl.length-1]).width+14;
           var ly=y+8+(nl.length-1)*36;
           if(lx+tw>IMGW-PAD){ lx=PAD+52; ly=y+16+nl.length*36; }
-          ctx.fillStyle = party==="REP"?C.red:"#8A8F98";
+          ctx.fillStyle = party==="REP"?C.red:"#555E74";
           ctx.fillRect(lx,ly,tw,26);
           ctx.fillStyle="#fff"; ctx.font=F("bold",18);
           ctx.fillText(tag,lx+11,ly+19);
